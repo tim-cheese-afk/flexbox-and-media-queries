@@ -1,0 +1,68 @@
+main{
+    display:flex;
+    flex-wrap:wrap;
+}
+
+body{
+    background-color: white; 
+    font-family: 'Courier New', Courier, monospace;
+}
+
+header, footer{
+    color: white;
+    background-color: rgb(9, 9, 90);
+    text-align: center; 
+    padding: 4px;
+}
+
+main{
+    background-color: white;
+    text-align: center;
+}
+
+a:link, a:visited, a:active{
+    color: rgb(26, 26, 131);
+    text-decoration: none;
+}
+
+a:hover{
+    text-decoration: underline;
+}
+
+#intro{
+    text-align: center;
+    width: 90%;
+    margin: auto;
+}
+
+.section{
+    margin: 50px;
+    width: 700px;
+    height: 700px;
+    text-align: center;
+}
+
+.section-img{
+    padding: 10px;
+    height: 50%;
+}
+
+@media (max-width: 1650px){
+    .section{
+        width: 500px; 
+        height: 500px;
+    }
+}
+
+@media (max-width: 1250px){
+    .section{
+        width: 350px;
+        height: 350px;
+    }
+}
+
+@media (max-width: 950px){
+    .section{
+        width: 100%; 
+    }
+}
